@@ -13,8 +13,6 @@
 migrate_working_dir/
 
 # Environment variables
-.env
-.env.local
 .env.*.local
 
 # IntelliJ related
@@ -48,3 +46,5 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+config.bat
+node_modules
